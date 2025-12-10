@@ -1,0 +1,8 @@
+export const metadata = {
+  title: "Blogs of Jaigarh fort | Jaigarh Kila | Jaivana Cannon | Places To Visit In Jaipur " ,
+  description: "The Jaigarh kila and related posts. Read more about jaivana cannon. The Places to visit in Jaipur and beautiful history behind it. Forts of rajasthan.",
+};
+
+export default function Layout({ children }) {
+  return <>{children}</>;
+}

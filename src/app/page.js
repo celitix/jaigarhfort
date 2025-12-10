@@ -1,65 +1,182 @@
 import Image from "next/image";
+import Hero from "@/app/components/hero";
+import DualCarousel from "@/app/components/dualcarousel";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+ <>
+ {/*============= Hero Section=============== */}
+ <Hero />
+
+ {/*============= About Section=============== */}
+    <section className="py-16 bg-white">
+      <div className="max-w-6xl mx-auto px-4 text-center">
+        {/* Heading */}
+        <h2 className="font-raleway text-3xl md:text-4xl font-semibold text-gray-900">
+          About Jaigarh Fort
+        </h2>
+        <div className="w-20 h-1 bg-yellow-500 mx-auto mt-2 mb-12"></div>
+
+        {/* Grid Section */}
+        <div className="font-raleway grid grid-cols-1 md:grid-cols-3 gap-12">
+
+          {/* Card 1 */}
+          <div className="flex flex-col items-center">
+            <div className="w-40 h-28 relative mb-4">
+              <Image
+                src="/assets/Stunning-View-sepia.jpg"   
+                alt="Stunning View"
+                fill
+                className="object-cover rounded"
+              />
+            </div>
+
+            <h3 className="text-xl font-semibold mb-2">Stunning View</h3>
+            <p className="text-gray-600 text-sm leading-relaxed">
+              Situated at a height on the hills of Aravali the Jaigarh fort
+              provides a picturesque view. The high walls of the fort give a
+              magical appeal to the entire area.
+            </p>
+          </div>
+
+          {/* Card 2 */}
+          <div className="flex flex-col items-center">
+            <div className="w-40 h-28 relative mb-4">
+              <Image
+                src="/assets/unending-walls.jpg"
+                alt="Unending Walls"
+                fill
+                className="object-cover rounded"
+              />
+            </div>
+
+            <h3 className="text-xl font-semibold mb-2">Unending Walls</h3>
+            <p className="text-gray-600 text-sm leading-relaxed">
+              Forts are meant to be massive in structure and hence their walls 
+              are the major attractions. The unending walls of the forts of 
+              Rajasthan have their own story.
+            </p>
+          </div>
+
+          {/* Card 3 */}
+          <div className="flex flex-col items-center">
+            <div className="w-40 h-28 relative mb-4">
+              <Image
+                src="/assets/Museum.jpg"
+                alt="Museum"
+                fill
+                className="object-cover rounded"
+              />
+            </div>
+
+            <h3 className="text-xl font-semibold mb-2">Museum</h3>
+            <p className="text-gray-600 text-sm leading-relaxed">
+              Such royal history deserves to be displayed in a museum. The 
+              Jaigarh fort museum hosts vintage artifacts and some interesting 
+              hand-drawn plans of nearby places.
+            </p>
+          </div>
+
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </div>
+    </section>
+
+{/*=============== Carousel section=============== */}
+<DualCarousel />
+
+ {/*============= Nearby attractions section=============== */}
+   <section className="py-16 bg-white">
+      <div className="max-w-7xl mx-auto px-4 text-center">
+
+        {/* Heading */}
+        <h2 className="text-3xl md:text-4xl font-semibold text-gray-900">
+          Near By Attractions
+        </h2>
+        <div className="w-20 h-1 bg-yellow-500 mx-auto mt-2 mb-12"></div>
+
+        {/* Grid */}
+        <div className="font-raleway grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+
+          {/* Card 1 */}
+          <div className="flex flex-col items-center">
+            <div className="w-full h-56 relative mb-4">
+              <Image
+                src="/assets/amerfort.jpg"  
+                alt="Amber Fort"
+                fill
+                className="object-cover rounded"
+              />
+            </div>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">
+              Amber Fort
+            </h3>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              The Amber fort is a major tourist attraction of Rajasthan. It is
+              dramatic and magnificent in all sense.
+            </p>
+          </div>
+
+          {/* Card 2 */}
+          <div className="flex flex-col items-center">
+            <div className="w-full h-56 relative mb-4">
+              <Image
+                src="/assets/NahargarhFort.jpg"
+                alt="Nahargarh Fort"
+                fill
+                className="object-cover rounded"
+              />
+            </div>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">
+              Nahargarh Fort
+            </h3>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              Yet another protector on the same belt of Aravali, the Nahargarh
+              fort gives an awe-stuck view of the pink city.
+            </p>
+          </div>
+
+          {/* Card 3 */}
+          <div className="flex flex-col items-center">
+            <div className="w-full h-56 relative mb-4">
+              <Image
+                src="/assets/Kanak.jpg"
+                alt="Kanak Ghati"
+                fill
+                className="object-cover rounded"
+              />
+            </div>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">
+              Kanak Ghati
+            </h3>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              Live examples of royal construction, Kanak Ghati is a garden built
+              for the royal families.
+            </p>
+          </div>
+
+          {/* Card 4 */}
+          <div className="flex flex-col items-center">
+            <div className="w-full h-56 relative mb-4">
+              <Image
+                src="/assets/Jal-Mahal.jpg"
+                alt="Jal Mahal"
+                fill
+                className="object-cover rounded"
+              />
+            </div>
+            <h3 className="text-lg font-semibold text-gray-900 mb-2">
+              Jal Mahal
+            </h3>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              Palace built in the middle of a lake. That’s how it is called the
+              Jal Mahal. It is absolutely stunning in all its senses.
+            </p>
+          </div>
+
         </div>
-      </main>
-    </div>
+      </div>
+    </section>
+ 
+ </>
   );
 }
