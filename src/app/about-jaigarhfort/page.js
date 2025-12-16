@@ -6,9 +6,9 @@ const aboutpage = () => {
   return (
     <>
     {/*=============== Intro Section ==================*/}
-    <section className='text-center pt-12 pb-6'>
+    <section className='text-center  pb-6'>
         <div className='max-w-5xl mx-auto'>
-            <h2 className='font-raleway text-3xl md:text-4xl text-gray-900 font-semibold mt-16'>
+            <h2 className='font-raleway text-3xl md:text-4xl text-gray-900 font-semibold mt-8'>
                 About Jaigarh Fort
                 <span className='block mx-auto w-[10%] h-[2px] bg-yellow-500 mt-4'></span>
             </h2>

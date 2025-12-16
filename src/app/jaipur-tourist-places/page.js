@@ -7,8 +7,8 @@ const page = () => {
   return (
     <>
     {/*================= Intro Section ================*/}
-<section className='text-center pt-12 pb-6 font-raleway'>
-    <h2 className='text-3xl md:text-4xl text-gray-900 font-semibold mt-16'>
+<section className='text-center pb-6 font-raleway'>
+    <h2 className='text-3xl md:text-4xl text-gray-900 font-semibold mt-8'>
        Jaipur Tourist Places Near Jaigarh Fort
     </h2>
     <div className='w-40 mx-auto mt-4 border-b-2 border-yellow-500'></div>

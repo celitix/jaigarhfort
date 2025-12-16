@@ -1,6 +1,7 @@
-import { Geist, Geist_Mono, Gentium_Plus, Raleway } from "next/font/google";
+import { Geist, Geist_Mono, Gentium_Plus, Raleway, Iceberg } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/app/components/navbar";
+// import Navbar from "@/app/components/navbar";
+import Navbar from "@/app/components/newnav";
 import Footer from "@/app/components/footer";
 
 const geistSans = Geist({
@@ -18,6 +19,12 @@ const raleway = Raleway({
   subsets: ["latin"],
   variable: "--font-raleway",
   weight: ["400", "500", "600", "700"],
+});
+
+const iceberg = Iceberg({
+  subsets: ["latin"],
+  variable: "--font-iceberg",
+  weight: ["400",],
 });
 
 const gentium = Gentium_Plus({
@@ -44,7 +51,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${gentium.variable} ${raleway.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${gentium.variable} ${raleway.variable} ${iceberg.variable} antialiased`}
       >
         <Navbar />
         {children}

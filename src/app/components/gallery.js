@@ -83,15 +83,15 @@ export default function Gallery() {
   };
 
   return (
-    <div className="py-16 px-4 sm:px-6 lg:px-8">
+    <div className=" px-4 sm:px-6 lg:px-8">
       <div className="max-w-5xl mx-auto">
         {/* heading */}
-        <h2 className="font-raleway text-3xl font-bold text-gray-800 my-16 text-center">
+        <h2 className="font-raleway text-3xl font-bold text-gray-800 my-4 text-center py-6">
           Image Gallery
           <span className="block mt-3 h-[2px] bg-yellow-500 w-[8%] mx-auto" />
         </h2>
         {/* Gallery Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 ">
           {images.map((image) => (
             <div
               key={image.id}

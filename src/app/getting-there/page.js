@@ -5,8 +5,8 @@ const gettingtherepage = () => {
   return (
 <>
 {/*================= Intro Section ================*/}
-<section className='text-center pt-12 pb-6 font-raleway'>
-    <h2 className='text-3xl md:text-4xl text-gray-900 font-semibold mt-16'>
+<section className='text-center pb-6 font-raleway'>
+    <h2 className='text-3xl md:text-4xl text-gray-900 font-semibold mt-8'>
        Come Jaigarh With Us 
        <span className='block mx-auto w-[10%] h-[2px] bg-yellow-500 mt-4'></span>
     </h2>
