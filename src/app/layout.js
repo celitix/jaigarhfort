@@ -36,6 +36,9 @@ const gentium = Gentium_Plus({
 export const metadata = {
   title: "Jaigarh Fort | Forts In India | Rajasthan Fort | Forts Of Rajasthan",
   description: "The Jaigarh fort and other forts of Rajasthan. we take you to the forts in India and their wonderful charm. See here for more about rajasthan jaigarh fort ..",
+  alternates: {
+    canonical: "https://www.jaigarhfort.com/",
+  },
    icons: {
     icon: [
       { url: '/jaigarh-fort-32x32.png', sizes: '32x32', type: 'image/png' },
